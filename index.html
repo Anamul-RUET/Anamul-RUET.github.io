@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Anamul — Front-end Developer</title>
+    <meta name="description" content="Anamul's portfolio — front-end developer building accessible, fast, and maintainable websites.">
+    <meta name="author" content="Anamul">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <meta name="theme-color" content="#072033">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" role="banner">
+      <div class="container header-inner">
+        <a class="logo" href="#home">Anamul</a>
+        <nav class="nav" id="nav" role="navigation" aria-label="Main navigation">
+          <a href="#home">Home</a>
+          <a href="#projects">Projects</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section id="home" class="hero" aria-labelledby="hero-heading">
+        <div class="container hero-inner">
+          <div class="hero-text">
+            <h1 id="hero-heading">Hi, I'm Anamul</h1>
+            <p class="lead">I build accessible, responsive web interfaces using semantic HTML, modern CSS, and vanilla JavaScript.</p>
+            <p class="hero-cta">
+              <a class="btn" href="#projects">See my work</a>
+              <a class="btn btn-outline" href="#contact">Contact me</a>
+            </p>
+          </div>
+          <div class="hero-illustration" aria-hidden="true">
+            <svg width="320" height="220" viewBox="0 0 320 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="abstract shapes">
+              <rect width="320" height="220" rx="12" fill="url(#g)" />
+              <defs>
+                <linearGradient id="g" x1="0" x2="1">
+                  <stop offset="0%" stop-color="#12304d" />
+                  <stop offset="100%" stop-color="#5ab9f7" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="projects" aria-labelledby="projects-heading">
+        <div class="container">
+          <h2 id="projects-heading">Selected projects</h2>
+          <p class="muted">A few highlights. Links open in a new tab.</p>
+          <div class="projects-grid">
+            <article class="project-card">
+              <div class="thumb thumb-1" role="img" aria-label="personal blog screenshot"></div>
+              <h3>Personal Blog</h3>
+              <p>Static blog template focused on readable typography and fast load times.</p>
+              <p><a class="link" href="#" target="_blank" rel="noopener">Live demo</a> • <a class="link" href="#" target="_blank" rel="noopener">Source</a></p>
+            </article>
+
+            <article class="project-card">
+              <div class="thumb thumb-2" role="img" aria-label="task manager screenshot"></div>
+              <h3>Task Manager</h3>
+              <p>Small SPA demonstrating localStorage, keyboard accessibility, and state management without frameworks.</p>
+              <p><a class="link" href="#" target="_blank" rel="noopener">Live demo</a> • <a class="link" href="#" target="_blank" rel="noopener">Source</a></p>
+            </article>
+
+            <article class="project-card">
+              <div class="thumb thumb-3" role="img" aria-label="portfolio template screenshot"></div>
+              <h3>Portfolio Template</h3>
+              <p>This responsive template with semantic markup (what you're browsing now).</p>
+              <p><a class="link" href="#" target="_blank" rel="noopener">Use this template</a></p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="about" aria-labelledby="about-heading">
+        <div class="container">
+          <h2 id="about-heading">About</h2>
+          <div class="about-inner">
+            <div>
+              <p>I'm a front-end developer who loves simple, maintainable interfaces. My focus areas are accessibility, performance, and developer ergonomics.</p>
+              <p class="muted">Available for freelance and contract work.</p>
+            </div>
+            <aside class="skills">
+              <h3>Skills</h3>
+              <ul>
+                <li>HTML &amp; Semantic Markup</li>
+                <li>Responsive CSS (Flexbox &amp; Grid)</li>
+                <li>Vanilla JavaScript</li>
+                <li>Accessibility (a11y)</li>
+                <li>Git &amp; Tooling</li>
+              </ul>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="contact" aria-labelledby="contact-heading">
+        <div class="container">
+          <h2 id="contact-heading">Contact</h2>
+          <p>If you'd like to work together, email me or send a message using the form below.</p>
+          <div class="contact-columns">
+            <form id="contactForm" class="contact-form" novalidate>
+              <label>
+                <span class="label-text">Name</span>
+                <input type="text" name="name" required>
+              </label>
+              <label>
+                <span class="label-text">Email</span>
+                <input type="email" name="email" required>
+              </label>
+              <label>
+                <span class="label-text">Message</span>
+                <textarea name="message" rows="5" required></textarea>
+              </label>
+              <div class="form-actions">
+                <button type="submit" class="btn">Send message</button>
+                <div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
+              </div>
+            </form>
+
+            <div class="contact-info">
+              <p><strong>Email</strong><br><a href="mailto:you@example.com">you@example.com</a></p>
+              <p><strong>Location</strong><br>Dhaka, Bangladesh</p>
+              <p class="muted">Or connect on <a href="#">GitHub</a> / <a href="#">LinkedIn</a>.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <small>© <span id="year"></span> Anamul — Built with HTML, CSS &amp; JavaScript</small>
+        <div class="social">
+          <a href="#" aria-label="GitHub">GitHub</a>
+          <a href="#" aria-label="LinkedIn">LinkedIn</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/js/script.js" defer></script>
+  </body>
+</html>
